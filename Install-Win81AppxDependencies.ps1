@@ -107,7 +107,7 @@ while ($queue.Count -gt 0) {
 
     $matches = [regex]::Matches(
         $html,
-        '(?i)<a\s+[^>]*?href\s*=\s*(?:[""']([^""']+)[""']|([^\s>]+))[^>]*>',
+        '(?i)<a\s+[^>]*?href\s*=\s*"([^"]+)"[^>]*>',
         [System.Text.RegularExpressions.RegexOptions]::IgnoreCase
     )
 
